@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Environment & secrets
+config/.env
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+out.log
+test_output.log
+test_output.txt
+
+# Build output
+dist/
+
+# Scratch / debug
+scratch/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal ID images at root (sensitive)
+/id_back.jpg
+/id_back.png
+/id_front.jpg
+/id_front.png

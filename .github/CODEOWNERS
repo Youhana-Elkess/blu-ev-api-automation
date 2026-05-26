@@ -1,0 +1,8 @@
+# Default owners for the repo
+* @Youhana-Elkess
+
+# CI / workflow changes require QA lead review
+.github/workflows/* @Youhana-Elkess
+
+# Test changes
+tests/ @Youhana-Elkess

@@ -1,0 +1,25 @@
+{
+  "name": "platform-api-automation",
+  "version": "1.0.0",
+  "description": "Unified API Automation Framework for Platform Services",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^20.11.24",
+    "@types/pg": "^8.11.2",
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.3",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@microsoft/signalr": "^10.0.0",
+    "ioredis": "^5.10.1",
+    "playwright": "^1.59.1"
+  }
+}
